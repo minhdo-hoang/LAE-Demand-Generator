@@ -2,7 +2,8 @@
 venv/
 __pycache__/
 *.py[cod]
-data/
+data/*
+!data/lae_service_requests_365d_revised.csv
 figures/
 figure_final/
 output/
